@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Grab - Business Page</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, #ff9800, #ff5722);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 36px;
+        }
+
+        header p {
+            font-size: 18px;
+            margin-top: 10px;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 30px 20px;
+        }
+
+        .about {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .about h2 {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        .about p {
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        .images {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+
+        .images img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .services {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            margin-bottom: 40px;
+        }
+
+        .services h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .services ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .services ul li {
+            padding: 10px 0;
+            font-size: 16px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .services ul li:last-child {
+            border-bottom: none;
+        }
+
+        .whatsapp-btn {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: #25d366;
+            color: white;
+            padding: 15px 22px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+
+        .whatsapp-btn:hover {
+            background: #1ebe5d;
+        }
+
+        footer {
+            background: #222;
+            color: #ccc;
+            text-align: center;
+            padding: 15px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Grab Your Choice</h1>
+    <p>Everything You Need, One Click Away</p>
+</header>
+
+<div class="container">
+
+    <div class="about">
+        <h2>About Grab Your Choice</h2>
+        <p>
+            Grab is your trusted business platform where quality, speed, and customer
+            satisfaction come together. We provide reliable services and products to make
+            your daily life easier and smarter.
+        </p>
+    </div>
+
+    <div class="images">
+        <img src="data:image/jpeg;base64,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
+        " alt="Service Image 1">
+        <img src="/WhatsApp Image 2026-02-01 at 10.20.42 PM.jpeg" alt="Service Image 2">
+        <img src="/WhatsApp Image 2026-02-01 at 10.20.50 PM.jpeg" alt="Service Image 3">
+    </div>
+
+    <div class="services">
+        <h2>Why Choose Grab?</h2>
+        <ul>
+            <li>✔ Fast and reliable service</li>
+            <li>✔ Affordable pricing</li>
+            <li>✔ Customer-friendly support</li>
+            <li>✔ Trusted by many happy clients</li>
+        </ul>
+    </div>
+
+</div>
+
+<!-- WhatsApp Button -->
+<a class="whatsapp-btn"
+   href="https://wa.me/8801313835154"
+   target="_blank">
+   💬 Chat on WhatsApp
+</a>
+
+<footer>
+    © 2026 Grab. All Rights Reserved.
+</footer>
+
+</body>
+</html>
